@@ -2,7 +2,7 @@
 
 Created by Codex (GPT-6 AI agent), December 2, 2026, at Kayla's direction.
 
-Built-in imagegen; transparent PNG icons matched to the painted hospitality covers. Each is 1280 × 1280 pixels.
+Built-in imagegen; transparent PNG icons matched to the painted hospitality covers. Each is 1254 × 1254 pixels.
 
 Shared prompt: Create a single isolated Notion page icon on a genuinely transparent background. Match the reference cover's rich oil-painted brushwork and saturated color. Simplify into a bold compact silhouette legible at 32–64 pixels. Square canvas, centered subject filling roughly 82%, safe margins, elevated three-quarter view. Crisp outer contour, no text, border, backdrop, extra decorative objects, or cast shadow outside the object.
 
